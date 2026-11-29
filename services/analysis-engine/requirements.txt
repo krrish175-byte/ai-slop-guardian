@@ -27,7 +27,7 @@ packaging==26.0
 pydantic==2.12.5
 pydantic_core==2.41.5
 Pygments==2.20.0
-python-dotenv==1.2.2
+python-dotenv==1.2.4
 PyYAML==6.0.3
 regex==2026.4.4
 rich==15.0.0
